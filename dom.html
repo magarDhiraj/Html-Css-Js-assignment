@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="dom.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-row">
+            <a class="logo" href="index.html">My JS Assignment</a>
+            <nav aria-label="Main navigation">
+                <a href="arrays.html">Arrays</a>
+                <a href="objects.html">Objects</a>
+                <a href="functions.html">Functions</a>
+                <a class="active" href="dom.html">DOM</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <div class="page-heading">
+            <p class="eyebrow">Section 04</p>
+            <h1>DOM Manipulation</h1>
+            <p>Try each activity directly on this page. These questions change webpage elements when you click buttons.</p>
+        </div>
+
+        <section class="question-list">
+            <article class="question-card">
+                <span class="question-number">Question 1</span>
+                <h2>Change Text Using JavaScript</h2>
+                <h3 id="welcomeHeading">Welcome to My Website</h3>
+                <button id="changeTextButton">Change Text</button>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 2</span>
+                <h2>Change Background Color</h2>
+                <p id="colorParagraph" class="demo-paragraph">Click one of the buttons to change my background color.</p>
+                <div class="form-row">
+                    <button id="redButton">Red</button>
+                    <button id="greenButton">Green</button>
+                    <button id="blueButton">Blue</button>
+                </div>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 3</span>
+                <h2>Show and Hide Password</h2>
+                <div class="form-row">
+                    <input type="text" id="usernameInput" placeholder="Username" aria-label="Username">
+                    <input type="password" id="passwordInput" placeholder="Password" aria-label="Password">
+                    <button id="togglePasswordButton" type="button">Show Password</button>
+                </div>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 4</span>
+                <h2>Display User Input</h2>
+                <div class="form-row">
+                    <input type="text" id="studentNameInput" placeholder="Enter student's name" aria-label="Student name">
+                    <button id="submitNameButton" type="button">Submit</button>
+                </div>
+                <p id="nameResult" class="output" aria-live="polite"></p>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 5</span>
+                <h2>Simple Counter Application</h2>
+                <p id="counterValue" class="counter-number">0</p>
+                <div class="form-row">
+                    <button id="incrementButton">Increment</button>
+                    <button id="decrementButton">Decrement</button>
+                    <button id="resetButton" class="secondary">Reset</button>
+                </div>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 6</span>
+                <h2>Change Image Using DOM</h2>
+                <p>Click the button to change the cat picture to a dog picture.</p>
+                <img id="animalImage" class="demo-image" src="cat.svg" alt="A simple drawing of a cat">
+                <button id="changeImageButton">Change Image</button>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 7</span>
+                <h2>Add New Items to a List</h2>
+                <div class="form-row">
+                    <input type="text" id="newItemInput" placeholder="Enter an item" aria-label="New list item">
+                    <button id="addItemButton">Add Item</button>
+                </div>
+                <ul id="shoppingList"></ul>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 8</span>
+                <h2>Remove an Element from a List</h2>
+                <ul id="studentList">
+                    <li>Ram</li>
+                    <li>Sita</li>
+                    <li>Hari</li>
+                    <li>Gita</li>
+                    <li>John</li>
+                </ul>
+                <button id="removeStudentButton">Remove Last Student</button>
+                <p id="removeStudentMessage" class="output" aria-live="polite"></p>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 9</span>
+                <h2>Simple Form Validation Using DOM</h2>
+                <form id="registrationForm">
+                    <div class="form-row">
+                        <input type="text" id="registrationName" placeholder="Name" aria-label="Name">
+                        <input type="text" id="registrationEmail" placeholder="Email" aria-label="Email">
+                        <input type="password" id="registrationPassword" placeholder="Password" aria-label="Password">
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+                <p id="validationMessage" class="output" aria-live="polite"></p>
+            </article>
+
+            <article class="question-card">
+                <span class="question-number">Question 10</span>
+                <h2>Change CSS Class Using DOM</h2>
+                <h3 id="domStyleHeading">JavaScript DOM</h3>
+                <p id="domStyleParagraph">This paragraph will change its appearance when you click the button.</p>
+                <button id="applyStyleButton">Apply Styling</button>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container">DOM Manipulation — Questions 1 to 10</div></footer>
+</body>
+</html>

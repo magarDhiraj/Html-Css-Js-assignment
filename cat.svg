@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160">
+  <rect width="220" height="160" rx="14" fill="#f2f6ff"/>
+  <path d="M55 67 L48 25 L85 48 Q110 38 135 48 L172 25 L165 70" fill="#f0b66b" stroke="#704b35" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="110" cy="91" rx="61" ry="51" fill="#f0b66b" stroke="#704b35" stroke-width="5"/>
+  <circle cx="88" cy="86" r="6" fill="#26354a"/>
+  <circle cx="132" cy="86" r="6" fill="#26354a"/>
+  <path d="M102 101 Q110 108 118 101 L110 96 Z" fill="#c96d70"/>
+  <path d="M110 107 Q100 119 91 111 M110 107 Q120 119 129 111" fill="none" stroke="#704b35" stroke-width="3" stroke-linecap="round"/>
+  <path d="M55 103 L88 101 M53 115 L88 111 M165 103 L132 101 M167 115 L132 111" stroke="#704b35" stroke-width="2" stroke-linecap="round"/>
+  <text x="110" y="151" text-anchor="middle" font-family="Arial" font-size="12" fill="#526079">CAT</text>
+</svg>
